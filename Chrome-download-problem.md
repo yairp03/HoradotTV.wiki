@@ -1,0 +1,2 @@
+If you're here, it's should mean you don't have chrome installed on your PC, which is required for the program to work.  
+You can install chrome by searching "Download Google Chrome" on Google or by clicking here: [Download Google Chrome](https://www.google.com/chrome/).
