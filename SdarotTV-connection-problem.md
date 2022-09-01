@@ -1,4 +1,4 @@
-If you are here, it means your PC wasn't able to connect to the SdarotTV site, you cant check this by clicking [here](https://sdarot.to/).
+If you are here, it means your PC wasn't able to connect to the SdarotTV site, you can check this by clicking [here](https://sdarot.tw/).
 To fix it, follow this guide.
 
 ---
