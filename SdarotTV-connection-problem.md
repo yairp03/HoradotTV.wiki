@@ -3,7 +3,7 @@ To fix it, follow this guide.
 
 ---
 ### Disable SdarotTV block on Windows
-1. Go to Setting -> Network & internet -> Ethernet / Wi-Fi -> DNS server assignment.
+1. Go to Setting -> Network & internet -> Ethernet / Wi-Fi -> (Connected Network) -> DNS server assignment.
 2. Click on `Edit`.
 3. Change from `Automatic (DHCP)` to `Manual`.
 4. Turn on `IPv4`.
