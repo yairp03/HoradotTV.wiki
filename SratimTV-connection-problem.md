@@ -1,0 +1,1 @@
+same fix as [SdarotTV](https://github.com/yairp03/HoradotTV/wiki/SdarotTV-connection-problem)
